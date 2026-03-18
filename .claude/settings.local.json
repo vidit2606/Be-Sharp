@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l \"/Users/viditbhargava/Desktop/AI and Financial Information/Final Project\"/**/*.py \"/Users/viditbhargava/Desktop/AI and Financial Information/Final Project\"/*.py)",
+      "Bash(find . -name \"*.py\" -exec wc -l {} +)",
+      "WebFetch(domain:massive.com)"
+    ]
+  }
+}
